@@ -1,0 +1,231 @@
+{
+  "serie": "INEGI EMEC rama 4632, nacional, indice de ingresos base 2018 = 100",
+  "caracterizacion": {
+    "periodos": 207,
+    "inicio": "2008-01-01",
+    "fin": "2025-03-01",
+    "minimo": {
+      "mes": "2020-04-01",
+      "valor": 22.9
+    },
+    "maximo": {
+      "mes": "2024-12-01",
+      "valor": 236.4
+    },
+    "promedio_anual": {
+      "2008": 73.8,
+      "2009": 71.6,
+      "2010": 70.1,
+      "2011": 65.4,
+      "2012": 72.4,
+      "2013": 77.5,
+      "2014": 78.9,
+      "2015": 81.8,
+      "2016": 87.9,
+      "2017": 90.4,
+      "2018": 100.0,
+      "2019": 104.2,
+      "2020": 69.6,
+      "2021": 88.7,
+      "2022": 109.8,
+      "2023": 132.9,
+      "2024": 130.8,
+      "2025": 107.8
+    },
+    "corr_nivel_amplitud": {
+      "r": 0.91,
+      "p": 0.0
+    },
+    "cv_amplitud_absoluta": 0.359,
+    "cv_amplitud_relativa": 0.178
+  },
+  "descomposicion": {
+    "indice_estacional": {
+      "1": 0.947,
+      "2": 0.833,
+      "3": 0.88,
+      "4": 0.863,
+      "5": 0.911,
+      "6": 0.956,
+      "7": 1.066,
+      "8": 0.987,
+      "9": 0.878,
+      "10": 0.93,
+      "11": 1.093,
+      "12": 1.657
+    }
+  },
+  "estacionariedad": {
+    "log": {
+      "adf": -0.88,
+      "p": 0.7943,
+      "rezagos": 13
+    },
+    "diferencia_1": {
+      "adf": -5.765,
+      "p": 0.0,
+      "rezagos": 12
+    },
+    "diferencia_12": {
+      "adf": -3.706,
+      "p": 0.004,
+      "rezagos": 13
+    },
+    "diferencia_1_y_12": {
+      "adf": -6.226,
+      "p": 0.0,
+      "rezagos": 11
+    },
+    "acf_significativos": [
+      1,
+      3,
+      4,
+      5,
+      8,
+      9,
+      11,
+      12,
+      13,
+      15,
+      16
+    ],
+    "limite_95": 0.141
+  },
+  "correlacion_cruzada": {
+    "por_rezago": {
+      "-6": 0.123,
+      "-5": 0.158,
+      "-4": 0.163,
+      "-3": 0.232,
+      "-2": 0.344,
+      "-1": 0.481,
+      "0": 0.559,
+      "1": 0.478,
+      "2": 0.325,
+      "3": 0.199,
+      "4": 0.137,
+      "5": 0.106,
+      "6": 0.111
+    },
+    "rezago_max": 0,
+    "corr_max": 0.559,
+    "n": 195
+  },
+  "prueba": {
+    "meses": "2024-04-01 a 2025-03-01",
+    "modelos": {
+      "Suavizamiento simple": {
+        "MAE": 20.17,
+        "RMSE": 34.99,
+        "MAPE": 13.45,
+        "parametros": {
+          "alpha": 0.159
+        }
+      },
+      "Holt": {
+        "MAE": 21.03,
+        "RMSE": 34.54,
+        "MAPE": 14.58,
+        "parametros": {
+          "alpha": 0.141,
+          "beta": 0.0
+        }
+      },
+      "Holt-Winters multiplicativo": {
+        "MAE": 9.43,
+        "RMSE": 11.63,
+        "MAPE": 6.71,
+        "parametros": {
+          "alpha": 1.0,
+          "beta": 0.0,
+          "gamma": 0.0
+        }
+      },
+      "SARIMA": {
+        "MAE": 8.23,
+        "RMSE": 10.51,
+        "MAPE": 5.79,
+        "parametros": {
+          "orden": [
+            0,
+            1,
+            1
+          ],
+          "estacional": [
+            1,
+            1,
+            1,
+            12
+          ],
+          "AIC": -371.27
+        }
+      }
+    },
+    "ganador": "SARIMA"
+  },
+  "residuos": {
+    "ljung_box": {
+      "12": 0.7802,
+      "24": 0.9405
+    },
+    "arch_p": 0.0,
+    "levene_mitades_p": 0.0152,
+    "arch_sin_2020_2021_p": 0.8853,
+    "levene_2009_2019_vs_2022_2025_p": 0.8004,
+    "desv_residuo": {
+      "2009-2019": 0.0532,
+      "2020-2021": 0.1833,
+      "2022-2025": 0.0588
+    }
+  },
+  "pronostico": [
+    {
+      "mes": "2025-04",
+      "pronostico": 112.5,
+      "bajo_95": 96.3,
+      "alto_95": 131.5,
+      "mismo_mes_anio_anterior": 109.2,
+      "cambio_anual_pct": 3.0
+    },
+    {
+      "mes": "2025-05",
+      "pronostico": 121.4,
+      "bajo_95": 101.4,
+      "alto_95": 145.3,
+      "mismo_mes_anio_anterior": 122.8,
+      "cambio_anual_pct": -1.1
+    },
+    {
+      "mes": "2025-06",
+      "pronostico": 130.2,
+      "bajo_95": 107.2,
+      "alto_95": 158.1,
+      "mismo_mes_anio_anterior": 129.9,
+      "cambio_anual_pct": 0.2
+    },
+    {
+      "mes": "2025-07",
+      "pronostico": 137.4,
+      "bajo_95": 111.8,
+      "alto_95": 169.0,
+      "mismo_mes_anio_anterior": 138.4,
+      "cambio_anual_pct": -0.7
+    },
+    {
+      "mes": "2025-08",
+      "pronostico": 127.9,
+      "bajo_95": 102.8,
+      "alto_95": 159.1,
+      "mismo_mes_anio_anterior": 129.7,
+      "cambio_anual_pct": -1.4
+    },
+    {
+      "mes": "2025-09",
+      "pronostico": 115.0,
+      "bajo_95": 91.5,
+      "alto_95": 144.6,
+      "mismo_mes_anio_anterior": 117.5,
+      "cambio_anual_pct": -2.1
+    }
+  ]
+}

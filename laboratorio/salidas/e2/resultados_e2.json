@@ -1,0 +1,271 @@
+{
+  "maquina": "Linux x86_64, Python 3.13.18",
+  "A": {
+    "corridas": 24,
+    "anova": [
+      {
+        "index": "C(bloque)",
+        "sum_sq": 0.01201,
+        "df": 2.0,
+        "F": 7.45015,
+        "PR(>F)": 0.00626
+      },
+      {
+        "index": "C(formato)",
+        "sum_sq": 9.68314,
+        "df": 1.0,
+        "F": 12014.25886,
+        "PR(>F)": 0.0
+      },
+      {
+        "index": "C(anios)",
+        "sum_sq": 0.35587,
+        "df": 1.0,
+        "F": 441.53615,
+        "PR(>F)": 0.0
+      },
+      {
+        "index": "C(validacion)",
+        "sum_sq": 0.1763,
+        "df": 1.0,
+        "F": 218.74119,
+        "PR(>F)": 0.0
+      },
+      {
+        "index": "C(formato):C(anios)",
+        "sum_sq": 0.01688,
+        "df": 1.0,
+        "F": 20.94915,
+        "PR(>F)": 0.00043
+      },
+      {
+        "index": "C(formato):C(validacion)",
+        "sum_sq": 0.17523,
+        "df": 1.0,
+        "F": 217.41945,
+        "PR(>F)": 0.0
+      },
+      {
+        "index": "C(anios):C(validacion)",
+        "sum_sq": 7e-05,
+        "df": 1.0,
+        "F": 0.08595,
+        "PR(>F)": 0.77369
+      },
+      {
+        "index": "C(formato):C(anios):C(validacion)",
+        "sum_sq": 0.01226,
+        "df": 1.0,
+        "F": 15.2157,
+        "PR(>F)": 0.0016
+      },
+      {
+        "index": "Residual",
+        "sum_sq": 0.01128,
+        "df": 14.0,
+        "F": NaN,
+        "PR(>F)": NaN
+      }
+    ],
+    "shapiro_residuos_p": 0.2418,
+    "levene_por_tratamiento_p": 0.5337,
+    "promedios": [
+      {
+        "formato": "csv",
+        "anios": 1,
+        "validacion": "pandera",
+        "segundos": 0.0696
+      },
+      {
+        "formato": "csv",
+        "anios": 1,
+        "validacion": "reglas",
+        "segundos": 0.0283
+      },
+      {
+        "formato": "csv",
+        "anios": 2,
+        "validacion": "pandera",
+        "segundos": 0.0963
+      },
+      {
+        "formato": "csv",
+        "anios": 2,
+        "validacion": "reglas",
+        "segundos": 0.0494
+      },
+      {
+        "formato": "xlsx",
+        "anios": 1,
+        "validacion": "pandera",
+        "segundos": 0.6966
+      },
+      {
+        "formato": "xlsx",
+        "anios": 1,
+        "validacion": "reglas",
+        "segundos": 0.7661
+      },
+      {
+        "formato": "xlsx",
+        "anios": 2,
+        "validacion": "pandera",
+        "segundos": 1.5167
+      },
+      {
+        "formato": "xlsx",
+        "anios": 2,
+        "validacion": "reglas",
+        "segundos": 1.3756
+      }
+    ],
+    "deteccion_min_pct": 100.0,
+    "falsos_positivos_max": 0,
+    "efectos_log10": {
+      "F": 1.2704,
+      "A": 0.2435,
+      "V": -0.1714,
+      "FA": 0.053,
+      "FV": 0.1709,
+      "AV": 0.0034,
+      "FAV": -0.0452
+    }
+  },
+  "B": {
+    "corridas": 18,
+    "anova": [
+      {
+        "index": "C(anios)",
+        "sum_sq": 0.41731,
+        "df": 2.0,
+        "F": 3436.50373,
+        "PR(>F)": 0.0
+      },
+      {
+        "index": "C(validacion)",
+        "sum_sq": 0.4611,
+        "df": 1.0,
+        "F": 7594.27357,
+        "PR(>F)": 0.0
+      },
+      {
+        "index": "C(anios):C(validacion)",
+        "sum_sq": 0.03102,
+        "df": 2.0,
+        "F": 255.4736,
+        "PR(>F)": 0.0
+      },
+      {
+        "index": "Residual",
+        "sum_sq": 0.00073,
+        "df": 12.0,
+        "F": NaN,
+        "PR(>F)": NaN
+      }
+    ],
+    "promedios": [
+      {
+        "anios": 1,
+        "validacion": "pandera",
+        "segundos": 0.064
+      },
+      {
+        "anios": 1,
+        "validacion": "reglas",
+        "segundos": 0.0236
+      },
+      {
+        "anios": 2,
+        "validacion": "pandera",
+        "segundos": 0.0915
+      },
+      {
+        "anios": 2,
+        "validacion": "reglas",
+        "segundos": 0.0465
+      },
+      {
+        "anios": 3,
+        "validacion": "pandera",
+        "segundos": 0.1194
+      },
+      {
+        "anios": 3,
+        "validacion": "reglas",
+        "segundos": 0.0697
+      }
+    ],
+    "shapiro_residuos_p": 0.1428
+  },
+  "C": {
+    "generador": "M = F·A·V (relacion de definicion I = FAVM, resolucion IV)",
+    "corridas_completo": 32,
+    "corridas_fraccionado": 16,
+    "ahorro_pct": 50.0,
+    "alias": {
+      "F": "AVM",
+      "A": "FVM",
+      "V": "FAM",
+      "M": "FAV",
+      "FA": "VM",
+      "FV": "AM",
+      "FM": "AV",
+      "I": "FAVM"
+    },
+    "efectos_completo": {
+      "F": 0.7081,
+      "A": 0.194,
+      "V": -0.1627,
+      "M": -0.1717,
+      "FA": -0.0061,
+      "FV": 0.107,
+      "FM": -0.5186,
+      "AV": 0.0552,
+      "AM": -0.0184,
+      "VM": 0.0349
+    },
+    "efectos_fraccionado": {
+      "F": 0.6727,
+      "A": 0.1119,
+      "V": -0.1823,
+      "M": -0.22,
+      "FA": 0.0675,
+      "FV": 0.0535,
+      "FM": -0.4783
+    }
+  },
+  "D": {
+    "optimo_csv": {
+      "validacion": "reglas",
+      "motor": "pandas",
+      "pred_seg": 0.0553
+    },
+    "optimo_xlsx": {
+      "validacion": "reglas",
+      "motor": "duckdb",
+      "pred_seg": 0.2411
+    },
+    "confirmacion": [
+      {
+        "formato": "csv",
+        "validacion": "reglas",
+        "motor": "pandas",
+        "media": 0.0629,
+        "desv": 0.0069,
+        "deteccion": 100.0
+      },
+      {
+        "formato": "xlsx",
+        "validacion": "reglas",
+        "motor": "duckdb",
+        "media": 0.2366,
+        "desv": 0.0134,
+        "deteccion": 100.0
+      }
+    ],
+    "linea_base_pandas_pandera_2anios": {
+      "csv": 0.1085,
+      "xlsx": 1.3286
+    }
+  }
+}

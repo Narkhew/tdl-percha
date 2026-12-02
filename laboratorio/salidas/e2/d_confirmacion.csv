@@ -1,0 +1,11 @@
+formato,validacion,motor,segundos,detectados_pct
+csv,reglas,pandas,0.06184533800001191,100.0
+csv,reglas,pandas,0.06755806199998915,100.0
+csv,reglas,pandas,0.07178142199995818,100.0
+csv,reglas,pandas,0.059234360999880664,100.0
+csv,reglas,pandas,0.054207252999958655,100.0
+xlsx,reglas,duckdb,0.25467033500012803,100.0
+xlsx,reglas,duckdb,0.2314951309999742,100.0
+xlsx,reglas,duckdb,0.24641313600000103,100.0
+xlsx,reglas,duckdb,0.22382581700003357,100.0
+xlsx,reglas,duckdb,0.22646823699983543,100.0

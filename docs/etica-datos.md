@@ -1,0 +1,22 @@
+# Declaración de ética y legalidad de datos · Percha (E2)
+
+Revisada el 18 de noviembre de 2026. Es la postura del equipo para un proyecto académico, no una opinión legal.
+Principios que aplican a todas las fuentes: se respeta robots.txt, el User-Agent se identifica con un correo de
+contacto, hay pausa de 1.5 segundos o más entre peticiones, se captura una vez al día y no se guarda ningún dato personal.
+
+| Fuente | Base de uso | Términos y licencia | Riesgo de privacidad | Sesgos conocidos | Cómo los mitigamos |
+|---|---|---|---|---|---|
+| INEGI · EMEC (ventas de ropa, nacional y Colima) | Información de Interés Nacional publicada como dato abierto | [Términos de libre uso del INEGI](https://www.inegi.org.mx/inegi/terminos.html): se puede usar y redistribuir citando la fuente | Ninguno: son índices agregados | Es nacional, no de Colima; la rama 4632 incluye bisutería y accesorios, no solo ropa; los últimos meses son cifras preliminares; los datos abiertos van atrasados (último mes: marzo de 2025) | Se dice en cada gráfica; se guarda el estatus (definitivas, revisadas, preliminares); la API con token agrega los meses recientes |
+| INEGI · DENUE de Colima (tiendas de ropa) | Directorio público de unidades económicas | Términos de libre uso del INEGI | El archivo trae teléfono, correo y página de cada negocio, y la razón social puede ser el nombre de una persona física | Solo incluye negocios registrados: deja fuera tianguis y venta por redes sociales. La fecha de alta refleja la actualización del directorio (2010, 2014, 2019, 2024), no la apertura del negocio | Se borran teléfono, correo, página y razón social antes de guardar en bronce (prueba en `tests/test_bronce_e_inegi.py`); la fecha de alta no se usa como antigüedad |
+| INEGI · Marco Geoestadístico (AGEB urbanas y municipios) | Cartografía oficial | Términos de libre uso del INEGI | Ninguno | Las AGEB rurales no tienen polígono urbano: 1.1% de las tiendas no cae en una AGEB urbana | Esas tiendas se conservan con `cvegeo_ageb` vacío y se cuentan por municipio |
+| Oggi (oggi.mx) | Catálogo público de su tienda en línea, leído con la API JSON pública de Shopify (`/products.json`), permitida por su robots.txt | Términos de uso: **pendiente de leer** en el navegador (`/policies/terms-of-service`; robots.txt no deja que un programa lo descargue) | Ninguno: solo prendas, precios y tallas | Es una marca de mezclilla de precio medio; la disponibilidad es la de la tienda en línea, no la de sus sucursales | Se usa solo para comparar surtido, precios y tallas; no se redistribuyen fotos ni descripciones, solo hechos (precio, talla, disponible) |
+| Generra (generra.com.mx) | Igual que Oggi: `/collections/caballero/products.json`, permitido | Términos de uso: **pendiente de leer** en el navegador | Ninguno | Solo su colección de caballero (80 prendas); marca de precio medio-alto | Igual que Oggi |
+| C&A (cyamoda.com) | Páginas públicas de categoría de hombre, permitidas por robots.txt; no se tocan `/on/demandware.store/`, `/search/` ni `/update/`, que están prohibidas | Términos de uso: **pendiente de leer** en el navegador (robots.txt prohíbe que un programa descargue `/terminos-condiciones.html`) | Ninguno | La primera captura (18 de noviembre) cayó en Buen Fin: el 100% de las prendas tenía rebaja de alrededor de 30%, así que no es el precio normal; no publica tallas en la categoría | Cada fila guarda su fecha; las comparaciones de rebajas se hacen por semana y se marca la temporada |
+| Liverpool | Evaluada y **descartada** | — | — | — | Respondió 403 a robots.txt desde la nube; sin robots.txt accesible no se captura (`extractores/liverpool.py`) |
+| Entrevista de campo (dueño de tienda de ropa de hombre) | Consentimiento verbal para usar sus respuestas en el proyecto | — | Se guarda sin nombre ni datos de contacto; sus cifras de ventas se citan como rangos | Es una sola tienda | Sus respuestas orientan preguntas, no se generalizan como dato de mercado |
+| Archivo de ventas de una tienda cliente (futuro) | Acuerdo por escrito con el dueño | Uso exclusivo para su propio análisis | Contiene ventas reales del negocio | Una sola tienda | Nunca se sube al repositorio (`.gitignore` excluye `privado/`); en el tablero solo se muestran resultados agregados |
+
+## Pendientes
+
+- [ ] Leer los términos de uso de Oggi, Generra y C&A en el navegador y anotar aquí qué permiten (uso académico, redistribución).
+- [ ] Si algún término prohíbe la extracción automática, sacar esa fuente de `FUENTES` en `extractores/captura.py` y anotarlo.

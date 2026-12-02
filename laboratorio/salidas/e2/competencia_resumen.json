@@ -1,0 +1,91 @@
+{
+  "establecimientos_4632": 1367,
+  "con_ageb_urbana_pct": 98.9,
+  "competencia_directa_463211": 1016,
+  "por_municipio": {
+    "Colima": 271,
+    "Manzanillo": 244,
+    "Tecomán": 191,
+    "Villa de Álvarez": 139,
+    "Cuauhtémoc": 60,
+    "Armería": 43,
+    "Comala": 30,
+    "Minatitlán": 18,
+    "Coquimatlán": 17,
+    "Ixtlahuacán": 3
+  },
+  "micro_0_a_5_personas_pct": 96.5,
+  "en_plaza_o_mercado": 99,
+  "plazas_top": {
+    "PLAZA MANZANILLO": 20,
+    "PLAZA SAN FERNANDO": 18,
+    "PLAZA MERCADO EL COLIMENSE": 8,
+    "MERCADO LAZARO CARDENAS": 4,
+    "MERCADO CONSTITUCION": 4,
+    "PLAZA SENDERA": 3,
+    "SORIANA": 3,
+    "MERCADO 5 DE MAYO": 3
+  },
+  "agebs_con_mas_tiendas": [
+    {
+      "cvegeo_ageb": "0600200010746",
+      "tiendas": 69,
+      "colonia": "CENTRO",
+      "municipio": "Colima"
+    },
+    {
+      "cvegeo_ageb": "0600900010520",
+      "tiendas": 60,
+      "colonia": "CENTRO",
+      "municipio": "Tecomán"
+    },
+    {
+      "cvegeo_ageb": "0600900010499",
+      "tiendas": 28,
+      "colonia": "CENTRO",
+      "municipio": "Tecomán"
+    },
+    {
+      "cvegeo_ageb": "060070001009A",
+      "tiendas": 28,
+      "colonia": "SANTIAGO",
+      "municipio": "Manzanillo"
+    },
+    {
+      "cvegeo_ageb": "0600700010140",
+      "tiendas": 27,
+      "colonia": "CENTRO",
+      "municipio": "Manzanillo"
+    },
+    {
+      "cvegeo_ageb": "0600500180038",
+      "tiendas": 26,
+      "colonia": "CENTRO",
+      "municipio": "Cuauhtémoc"
+    },
+    {
+      "cvegeo_ageb": "0600200010318",
+      "tiendas": 25,
+      "colonia": "MIGUEL HIDALGO",
+      "municipio": "Colima"
+    },
+    {
+      "cvegeo_ageb": "0600700011543",
+      "tiendas": 23,
+      "colonia": "SALAGUA",
+      "municipio": "Manzanillo"
+    },
+    {
+      "cvegeo_ageb": "0601000010095",
+      "tiendas": 21,
+      "colonia": "CENTRO",
+      "municipio": "Villa de Álvarez"
+    },
+    {
+      "cvegeo_ageb": "0600700010988",
+      "tiendas": 19,
+      "colonia": "CENTRO",
+      "municipio": "Manzanillo"
+    }
+  ]
+}

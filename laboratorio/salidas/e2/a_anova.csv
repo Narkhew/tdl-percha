@@ -1,0 +1,10 @@
+,sum_sq,df,F,PR(>F)
+C(bloque),0.01201,2.0,7.45015,0.00626
+C(formato),9.68314,1.0,12014.25886,0.0
+C(anios),0.35587,1.0,441.53615,0.0
+C(validacion),0.1763,1.0,218.74119,0.0
+C(formato):C(anios),0.01688,1.0,20.94915,0.00043
+C(formato):C(validacion),0.17523,1.0,217.41945,0.0
+C(anios):C(validacion),7e-05,1.0,0.08595,0.77369
+C(formato):C(anios):C(validacion),0.01226,1.0,15.2157,0.0016
+Residual,0.01128,14.0,,

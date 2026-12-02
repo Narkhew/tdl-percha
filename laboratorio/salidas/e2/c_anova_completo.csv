@@ -1,0 +1,17 @@
+,sum_sq,df,F,PR(>F)
+C(formato),4.01152,1.0,1234.16284,0.0
+C(anios),0.30106,1.0,92.62131,0.0
+C(validacion),0.21182,1.0,65.16606,0.0
+C(motor),0.23588,1.0,72.57003,0.0
+C(formato):C(anios),0.0003,1.0,0.09218,0.76534
+C(formato):C(validacion),0.09158,1.0,28.17504,7e-05
+C(anios):C(validacion),0.02434,1.0,7.48812,0.01464
+C(formato):C(motor),2.15164,1.0,661.96118,0.0
+C(anios):C(motor),0.0027,1.0,0.83008,0.37577
+C(validacion):C(motor),0.00976,1.0,3.00133,0.10242
+C(formato):C(anios):C(validacion),0.00444,1.0,1.36706,0.25944
+C(formato):C(anios):C(motor),0.00024,1.0,0.07486,0.78789
+C(formato):C(validacion):C(motor),0.04725,1.0,14.53719,0.00153
+C(anios):C(validacion):C(motor),0.00119,1.0,0.3671,0.55309
+C(formato):C(anios):C(validacion):C(motor),0.0037,1.0,1.13892,0.30172
+Residual,0.05201,16.0,,

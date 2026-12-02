@@ -1,0 +1,70 @@
+# Diccionario de datos · capa oro de Percha
+
+Generado por `python -m pipeline.correr`. Formato: Parquet en `data/oro/`.
+
+## catalogo_diario (5,048 filas)
+
+| Campo | Tipo | Descripcion |
+|---|---|---|
+| fecha_captura | fecha | Dia de la captura (hora de Ciudad de Mexico) |
+| tienda | texto | Oggi, Generra o C&A |
+| producto_id | texto | Identificador de la prenda en la tienda |
+| variante_id | texto | Identificador de la variante (color y talla); en C&A, producto + color |
+| sku | texto | SKU de la tienda |
+| nombre | texto | Nombre de la prenda tal como lo publica la tienda |
+| tipo_tienda | texto | Tipo o seccion de la tienda (antes de integrar) |
+| categoria | texto | Categoria de Percha (jerarquia: prenda -> tipo -> categoria -> grupo -> genero) |
+| grupo | texto | Parte de arriba, Parte de abajo, Abrigo o Accesorio |
+| genero | texto | Hombre (cliente: tienda de ropa de hombre) |
+| talla_original | texto | Talla como la escribe la tienda |
+| talla | texto | Talla normalizada (CH -> S, G -> L, EG -> XL; cintura 28 a 40) |
+| talla_tipo | texto | letra, cintura o sin_dato (C&A no publica tallas en la categoria) |
+| color_original | texto | Color como lo escribe la tienda |
+| color | texto | Color normalizado ('NEGRO P1' -> 'Negro') |
+| familia_color | texto | Familia de color (10 familias) |
+| precio_lista | MXN | Precio sin rebaja; si la tienda no publica precio anterior, igual al actual |
+| precio_actual | MXN | Precio de venta del dia |
+| precio_anterior_original | MXN | Precio anterior tal como lo publica la tienda (vacio = sin rebaja) |
+| descuento_pct | % | 1 - precio_actual / precio_lista |
+| en_rebaja | booleano | descuento_pct > 0 |
+| disponible | booleano | La variante se puede comprar en linea (vacio en C&A) |
+| fecha_alta | fecha | Alta de la prenda en la tienda (vacio en C&A) |
+| precio_minmax | 0 a 1 | Precio normalizado min-max dentro de su categoria |
+| precio_z | z | Precio estandarizado (z-score) dentro de su categoria |
+| rango_precio | texto | Tercil de precio por frecuencia dentro de la categoria |
+| rango_precio_ancho | texto | Tercil de precio por ancho igual (se compara con rango_precio) |
+| banda_descuento | texto | Sin rebaja, Hasta 30%, 31 a 50%, Mas de 50% |
+| atipico_precio_iqr / atipico_descuento_z / atipico_if | booleano | Marcas de atipico (se conservan) |
+| url | texto | Pagina de la prenda |
+| _fuente, _url, _capturado_utc, _ejecucion_id | texto | Linaje: de donde y cuando llego la fila |
+
+## catalogo_producto (3,152 filas)
+
+| Campo | Tipo | Descripcion |
+|---|---|---|
+| n_tallas / n_tallas_disponibles | entero | Tallas publicadas y tallas que se pueden comprar |
+| pct_tallas_agotadas | % | 1 - disponibles / publicadas (vacio en C&A) |
+| demas columnas |  | Igual que catalogo_diario, agregadas por prenda y color |
+
+## ventas_mercado (828 filas)
+
+| Campo | Tipo | Descripcion |
+|---|---|---|
+| mes | fecha | Primer dia del mes |
+| actividad | texto | SCIAN: 4632 ropa, bisuteria y accesorios de vestir; 463 textiles y calzado; 46 comercio al por menor |
+| region | texto | Nacional o Colima |
+| indice_ingresos | indice | Ingresos por suministro de bienes y servicios, base 2018 = 100 |
+| estatus | texto | Cifras definitivas, revisadas o preliminares (INEGI) |
+
+## tiendas_ropa_colima (1,367 filas)
+
+| Campo | Tipo | Descripcion |
+|---|---|---|
+| id / nom_estab | texto | Identificador y nombre del establecimiento en el DENUE |
+| codigo_act / nombre_act | texto | Clase SCIAN 4632xx |
+| per_ocu | texto | Personal ocupado (rango) |
+| municipio / localidad / nomb_asent | texto | Ubicacion administrativa |
+| en_plaza / nom_CenCom | booleano / texto | Si esta en una plaza o mercado y cual |
+| latitud / longitud | grados | Coordenadas WGS84 |
+| cvegeo_ageb | texto | AGEB urbana donde cae el punto (union espacial con el Marco Geoestadistico) |
+| tiendas_en_ageb | entero | Tiendas de ropa en la misma AGEB (competencia cercana) |

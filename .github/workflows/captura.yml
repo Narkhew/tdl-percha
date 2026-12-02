@@ -1,0 +1,63 @@
+name: Captura programada
+
+on:
+  schedule:
+    - cron: "31 23 * * *"   # 17:31 hora de Colima (UTC-6), todos los dias
+  workflow_dispatch:
+
+permissions:
+  contents: write   # solo para subir los datos capturados y la bitacora
+
+concurrency:
+  group: captura
+  cancel-in-progress: false
+
+jobs:
+  captura:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Catalogos de Oggi, Generra y C&A (diario)
+        run: python -m extractores.captura oggi generra cya
+
+      - name: INEGI EMEC y DENUE (lunes o ejecucion manual)
+        if: always()
+        env:
+          INEGI_TOKEN: ${{ secrets.INEGI_TOKEN }}
+          INEGI_ID_4632: ${{ secrets.INEGI_ID_4632 }}
+        run: |
+          if [ "$(date -u +%u)" = "1" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python -m extractores.captura emec_nacional emec_colima denue
+          fi
+
+      - name: Pipeline bronce -> plata -> oro
+        if: always()
+        run: python -m pipeline.correr
+
+      - name: Respaldo de bronce y prueba de restauracion
+        if: always()
+        run: python -m calidad.respaldo
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: respaldo-bronce-${{ github.run_id }}
+          path: respaldos/
+          retention-days: 90
+
+      - name: Subir datos y bitacora
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data calidad/bitacora_captura.csv calidad/reportes
+          git commit -m "datos: captura automatica $(date -u +%F)" || echo "Sin cambios"
+          git pull --rebase
+          git push

@@ -2,7 +2,7 @@
 
 Generado por `python -m pipeline.correr`. Formato: Parquet en `data/oro/`.
 
-## catalogo_diario (5,048 filas)
+## catalogo_diario (6,898 filas)
 
 | Campo | Tipo | Descripcion |
 |---|---|---|
@@ -38,7 +38,7 @@ Generado por `python -m pipeline.correr`. Formato: Parquet en `data/oro/`.
 | url | texto | Pagina de la prenda |
 | _fuente, _url, _capturado_utc, _ejecucion_id | texto | Linaje: de donde y cuando llego la fila |
 
-## catalogo_producto (3,152 filas)
+## catalogo_producto (4,124 filas)
 
 | Campo | Tipo | Descripcion |
 |---|---|---|

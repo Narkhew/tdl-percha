@@ -7,3 +7,6 @@ ejecucion_id,fuente,inicio_utc,fin_utc,duracion_s,estado,registros,archivo,error
 20261118T224137-a7bca8,denue,2026-11-18T22:42:02+00:00,2026-11-18T22:42:09+00:00,6.61,ok,1367,data/bronce/denue/2026-11-18.csv,,local
 20261118T224750-886731,generra,2026-11-18T22:47:50+00:00,2026-11-18T22:47:51+00:00,1.22,ok,743,data/bronce/generra/2026-11-18.csv,,local
 20261118T224800-c3c20a,generra,2026-11-18T22:48:00+00:00,2026-11-18T22:48:02+00:00,1.28,ok,743,data/bronce/generra/2026-11-18.csv,,local
+20261203T221448-5d199d,oggi,2026-12-03T22:14:48+00:00,2026-12-03T22:14:48+00:00,0.57,ok,460,data/bronce/oggi/2026-12-03.csv,,schedule
+20261203T221448-5d199d,generra,2026-12-03T22:14:48+00:00,2026-12-03T22:14:49+00:00,0.7,ok,630,data/bronce/generra/2026-12-03.csv,,schedule
+20261203T221448-5d199d,cya,2026-12-03T22:14:49+00:00,2026-12-03T22:15:06+00:00,16.58,ok,1413,data/bronce/cya/2026-12-03.csv,,schedule

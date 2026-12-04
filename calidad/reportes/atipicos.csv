@@ -1,6 +1,6 @@
 tipo,registros,decision
-precio fuera del rango IQR de su tienda y categoria,265,"marcar y conservar: al revisarlos son prendas caras reales (p. ej. pantalones cargo de Oggi a $1,149-1,179), no errores"
-descuento con z robusto > 3.5,0,marcar y conservar: rebaja real publicada por la tienda; se revisa en el tablero
-Isolation Forest (precio de lista y descuento),87,marcar; se usa para explicar los extremos en E3
-"precio en cero, negativo, vacio o >= $20,000 (error)",1929,corregir no es posible: la puerta de calidad lo manda a cuarentena con su motivo
+precio fuera del rango IQR de su tienda y categoria,394,"marcar y conservar: al revisarlos son prendas caras reales (p. ej. pantalones cargo de Oggi a $1,149-1,179), no errores"
+descuento con z robusto > 3.5,1585,marcar y conservar: rebaja real publicada por la tienda; se revisa en el tablero
+Isolation Forest (precio de lista y descuento),120,marcar; se usa para explicar los extremos en E3
+"precio en cero, negativo, vacio o >= $20,000 (error)",3644,corregir no es posible: la puerta de calidad lo manda a cuarentena con su motivo
 duplicados (ruido de captura),0,eliminar: ver reporte de integracion (entity resolution)

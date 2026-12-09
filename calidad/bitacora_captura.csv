@@ -28,3 +28,6 @@ ejecucion_id,fuente,inicio_utc,fin_utc,duracion_s,estado,registros,archivo,error
 20261208T082732-76fcdc,oggi,2026-12-08T08:27:32+00:00,2026-12-08T08:27:33+00:00,0.79,ok,460,data/bronce/oggi/2026-12-08.csv,,schedule
 20261208T082732-76fcdc,generra,2026-12-08T08:27:33+00:00,2026-12-08T08:27:34+00:00,0.49,ok,630,data/bronce/generra/2026-12-08.csv,,schedule
 20261208T082732-76fcdc,cya,2026-12-08T08:27:34+00:00,2026-12-08T08:28:11+00:00,37.66,ok,1489,data/bronce/cya/2026-12-08.csv,,schedule
+20261209T074944-4badee,oggi,2026-12-09T07:49:44+00:00,2026-12-09T07:49:45+00:00,0.57,ok,460,data/bronce/oggi/2026-12-09.csv,,schedule
+20261209T074944-4badee,generra,2026-12-09T07:49:45+00:00,2026-12-09T07:49:45+00:00,0.5,ok,630,data/bronce/generra/2026-12-09.csv,,schedule
+20261209T074944-4badee,cya,2026-12-09T07:49:45+00:00,2026-12-09T07:50:03+00:00,17.89,ok,1508,data/bronce/cya/2026-12-09.csv,,schedule

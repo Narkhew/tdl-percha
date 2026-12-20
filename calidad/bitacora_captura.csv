@@ -64,3 +64,6 @@ ejecucion_id,fuente,inicio_utc,fin_utc,duracion_s,estado,registros,archivo,error
 20261219T022749-a75cff,oggi,2026-12-19T02:27:49+00:00,2026-12-19T02:27:50+00:00,0.54,ok,464,data/bronce/oggi/2026-12-19.csv,,schedule
 20261219T022749-a75cff,generra,2026-12-19T02:27:50+00:00,2026-12-19T02:27:50+00:00,0.62,ok,630,data/bronce/generra/2026-12-19.csv,,schedule
 20261219T022749-a75cff,cya,2026-12-19T02:27:50+00:00,2026-12-19T02:28:09+00:00,18.23,ok,1260,data/bronce/cya/2026-12-19.csv,,schedule
+20261220T020809-a215b0,oggi,2026-12-20T02:08:09+00:00,2026-12-20T02:08:10+00:00,0.73,ok,464,data/bronce/oggi/2026-12-20.csv,,schedule
+20261220T020809-a215b0,generra,2026-12-20T02:08:10+00:00,2026-12-20T02:08:11+00:00,0.75,ok,630,data/bronce/generra/2026-12-20.csv,,schedule
+20261220T020809-a215b0,cya,2026-12-20T02:08:11+00:00,2026-12-20T02:08:24+00:00,13.72,ok,1252,data/bronce/cya/2026-12-20.csv,,schedule

@@ -1,9 +1,9 @@
 categoria,n,min,max,media,desv,pct_minmax_bajo_0.25,pct_z_entre_-1_y_1,terciles_por_frecuencia,terciles_por_ancho
 Accesorios,8,329.0,329.0,329.0,0.0,100.0,100.0,{'Medio': 8},{'Medio': 8}
-Camisas,10112,149.0,999.0,467.3,209.35,36.5,46.4,"{'Económico': 2659, 'Alto': 2658, 'Medio': 2658}","{'Económico': 4673, 'Medio': 1726, 'Alto': 1576}"
-Chamarras y chalecos,6190,209.3,1999.0,865.8,327.99,26.2,55.1,"{'Alto': 1835, 'Económico': 1835, 'Medio': 1834}","{'Económico': 2929, 'Medio': 2403, 'Alto': 172}"
-Jeans,11460,199.0,1179.0,768.77,291.94,26.7,54.7,"{'Económico': 3547, 'Alto': 3546, 'Medio': 3546}","{'Alto': 6544, 'Económico': 3205, 'Medio': 890}"
-Pantalones,9403,209.3,1179.0,650.52,311.52,40.2,51.1,"{'Medio': 2642, 'Alto': 2642, 'Económico': 2642}","{'Económico': 3959, 'Alto': 3262, 'Medio': 705}"
-Playeras y polos,34106,71.4,989.0,231.48,148.98,64.5,68.5,"{'Económico': 8691, 'Alto': 8690, 'Medio': 8690}","{'Económico': 23376, 'Medio': 1631, 'Alto': 1064}"
-Shorts y bermudas,4958,99.0,1029.0,301.74,146.21,65.9,69.8,"{'Alto': 1438, 'Económico': 1438, 'Medio': 1437}","{'Económico': 3450, 'Medio': 851, 'Alto': 12}"
-Suéteres y sudaderas,2995,279.3,1249.0,756.09,159.01,10.9,68.9,"{'Económico': 999, 'Medio': 998, 'Alto': 998}","{'Medio': 2064, 'Económico': 495, 'Alto': 436}"
+Camisas,10579,149.0,999.0,465.9,208.41,37.0,47.2,"{'Alto': 2814, 'Medio': 2814, 'Económico': 2814}","{'Económico': 4983, 'Medio': 1813, 'Alto': 1646}"
+Chamarras y chalecos,6469,209.3,1999.0,865.48,326.71,26.2,55.7,"{'Alto': 1928, 'Económico': 1928, 'Medio': 1927}","{'Económico': 3081, 'Medio': 2526, 'Alto': 176}"
+Jeans,11966,199.0,1179.0,767.69,292.01,26.9,54.8,"{'Alto': 3715, 'Medio': 3715, 'Económico': 3715}","{'Alto': 6836, 'Económico': 3381, 'Medio': 928}"
+Pantalones,9813,209.3,1179.0,648.95,311.38,40.6,51.5,"{'Alto': 2779, 'Económico': 2779, 'Medio': 2778}","{'Económico': 4187, 'Alto': 3412, 'Medio': 737}"
+Playeras y polos,35512,71.4,989.0,231.11,148.56,65.3,69.4,"{'Alto': 9159, 'Medio': 9159, 'Económico': 9159}","{'Económico': 24647, 'Medio': 1718, 'Alto': 1112}"
+Shorts y bermudas,5191,99.0,1029.0,301.42,145.85,66.3,70.2,"{'Económico': 1516, 'Alto': 1515, 'Medio': 1515}","{'Económico': 3637, 'Medio': 897, 'Alto': 12}"
+Suéteres y sudaderas,3134,279.3,1249.0,755.62,158.53,10.9,69.0,"{'Económico': 1045, 'Alto': 1045, 'Medio': 1044}","{'Medio': 2162, 'Económico': 519, 'Alto': 453}"

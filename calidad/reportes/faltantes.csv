@@ -1,11 +1,11 @@
 columna,tienda,faltantes,pct,mecanismo,tratamiento
-precio_anterior,Oggi,11308,99.9,MNAR (por diseno: vacio = sin rebaja),imputar con el precio actual
-precio_anterior,C&A,13801,24.1,MNAR (por diseno: vacio = sin rebaja),imputar con el precio actual
+precio_anterior,Oggi,11780,99.9,MNAR (por diseno: vacio = sin rebaja),imputar con el precio actual
+precio_anterior,C&A,15048,25.2,MNAR (por diseno: vacio = sin rebaja),imputar con el precio actual
 precio_anterior,Generra,20,0.1,MNAR (por diseno: vacio = sin rebaja),imputar con el precio actual
-talla,C&A,57382,100.0,MAR (depende de la fuente),no se imputa; talla_tipo = sin_dato
-disponible,C&A,57382,100.0,MAR (depende de la fuente),no se imputa
-fecha_alta,C&A,57382,100.0,MAR (depende de la fuente),no se imputa
-tipo_tienda,Oggi,11313,100.0,MAR (la tienda no llena product_type),"se deduce de la etiqueta hombre-categoria-*; si no hay, del nombre"
-tipo_tienda,Generra,528,3.8,MAR (la tienda no llena product_type),"se deduce de la etiqueta hombre-categoria-*; si no hay, del nombre"
+talla,C&A,59708,100.0,MAR (depende de la fuente),no se imputa; talla_tipo = sin_dato
+disponible,C&A,59708,100.0,MAR (depende de la fuente),no se imputa
+fecha_alta,C&A,59708,100.0,MAR (depende de la fuente),no se imputa
+tipo_tienda,Oggi,11785,100.0,MAR (la tienda no llena product_type),"se deduce de la etiqueta hombre-categoria-*; si no hay, del nombre"
+tipo_tienda,Generra,552,3.8,MAR (la tienda no llena product_type),"se deduce de la etiqueta hombre-categoria-*; si no hay, del nombre"
 color,Oggi,0,0.0,MCAR (casos aislados),se marca 'Sin color'
 color,Generra,0,0.0,MCAR (casos aislados),se marca 'Sin color'

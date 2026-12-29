@@ -97,3 +97,6 @@ ejecucion_id,fuente,inicio_utc,fin_utc,duracion_s,estado,registros,archivo,error
 20261228T030611-db0118,emec_nacional,2026-12-28T03:06:11+00:00,2026-12-28T03:06:12+00:00,1.31,ok,621,data/bronce/emec_nacional/2026-12-28.csv,,schedule
 20261228T030611-db0118,emec_colima,2026-12-28T03:06:12+00:00,2026-12-28T03:06:14+00:00,1.69,ok,207,data/bronce/emec_colima/2026-12-28.csv,,schedule
 20261228T030611-db0118,denue,2026-12-28T03:06:14+00:00,2026-12-28T03:06:18+00:00,3.5,vacio,0,,,schedule
+20261229T044843-05b442,oggi,2026-12-29T04:48:43+00:00,2026-12-29T04:48:44+00:00,0.61,ok,472,data/bronce/oggi/2026-12-29.csv,,schedule
+20261229T044843-05b442,generra,2026-12-29T04:48:44+00:00,2026-12-29T04:48:45+00:00,0.77,ok,630,data/bronce/generra/2026-12-29.csv,,schedule
+20261229T044843-05b442,cya,2026-12-29T04:48:45+00:00,2026-12-29T04:48:58+00:00,12.95,ok,1222,data/bronce/cya/2026-12-29.csv,,schedule
